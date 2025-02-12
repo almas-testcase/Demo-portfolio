@@ -1,0 +1,425 @@
+*
+{
+  margin:0;
+  padding:0;
+}
+.logo
+{
+    height:180px;
+    width:180px;
+    border-radius: 50%;
+}
+.navbar-section
+{
+    display: flex;
+    justify-content: center;
+    gap:4vh;
+    align-items: center;
+}
+.navbar-section a
+{
+    background-color: rgb(129, 210, 224);
+    border-radius: 5px;
+    padding:9px 15px;
+    text-decoration: none;
+    color:rgb(12, 11, 11);
+    font-size: 25px;
+}
+.navbar-section a:hover 
+{
+    cursor: pointer;
+    color:goldenrod;
+    opacity: 0.5;
+}
+.resume
+{
+    height:50px;
+    width:160px;
+    background-color:aqua;
+    border-radius: 3px;
+    border:none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+.fa-download
+{
+    color:blue;
+}
+.fa-download:hover
+{
+    color:red;
+}
+nav
+{
+    padding:2vh 1vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.my-name
+{
+   font-size: 7vh;
+   color:aqua;
+}
+h2
+{
+    font-size: 3vh;
+}
+h3
+{
+    width:50%;
+    font-size: 2vh;
+}
+h2,h3
+{
+    color:white;
+}
+.fa-brands
+{
+    font-size: 5vh;
+    color:aqua;
+}
+.font-logo
+{
+    margin-top: 4vh;
+    display: flex;
+    gap:5vh;
+}
+.image
+{
+    height:600px;
+    width:400px;
+    border-radius: 2px;
+}
+.main-1
+{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    width: 80%; 
+    margin: auto;
+}
+.main-2
+{
+    margin-top: 5vh;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.portfolio 
+{
+   font-size: 6vh;
+   color:black;
+   font-weight: bold;
+}
+.container-1,.container-2
+{
+    height:auto;
+    max-width:1200px;
+    border:4px solid grey;
+    display: flex;
+    justify-content: center;
+    gap:3vh;
+    align-items: center;
+}
+.main-2
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.bootstrap-img
+{
+    margin-top: 2vh;
+    margin-left: 2vh;
+    width:600px;
+    height:750px;
+    object-fit: cover;
+}
+.menu
+{
+    display: flex;
+    justify-content: center;
+    gap:2vh;
+}
+.university-name,.myself
+{
+    color:aqua;
+}
+.color
+{
+    background-color: aqua;
+    font-size: 2.5vh;
+    font-weight: bold;
+    color:white;
+    border-radius: 3px;
+}
+.left-hand
+{
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   width:80%;
+   margin:0 auto;
+   margin-top: 5vh;
+}
+.right-hand
+{
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   width:50%;
+}
+.upper,.lower
+{
+    display: flex;
+    justify-content: left;
+    gap:2vh;
+    flex-wrap: wrap;
+}
+.Comfortable,.Familiar,.Tools
+{
+    display: flex;
+    flex-direction: column;
+}
+.My-Education
+{
+    font-size: 5vh;
+    font-weight: bold;
+    color:rgb(29, 77, 35);
+    text-decoration: underline;
+}
+.main-3
+{
+  display: flex;
+  justify-content: center;
+  width:60%;
+  align-items: center;
+  margin:0 auto;
+}
+.msg-container
+{
+    width:550px;
+    height:500px;
+    border:3px solid grey;
+    box-shadow: 0px 0px 4px 4px rgb(185, 177, 177);
+    align-items: center;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+}
+.input
+{
+    padding:2vh 4vh;
+    border-radius: 1vh;
+    border:3px solid rgb(187, 181, 181);
+}
+.queries
+{
+    margin-top:3vh;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+.comments
+{
+    padding:3vh 4vh;
+    border-radius: 1vh;
+    border:3px solid rgb(187, 181, 181);
+}
+.submit-btn
+{
+    height:45px;
+    width:120px;
+    padding:10px;
+    border-radius: 4px;
+    color:white;
+    background-color: red;
+    margin-top:3vh;
+    border:none;
+}
+.submit-btn:hover 
+{
+    background-color:  rgb(209, 131, 13);
+    opacity:0.5;
+    transform: translateY(-2px);
+}
+.Contact-with-me
+{
+    font-size:4vh;
+    color:black;
+    font-weight: bold;
+    margin-bottom: 2vh;
+}
+.main-4
+{
+    margin-top: 4vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.address
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+p
+{
+    font-weight: bold;
+}
+.footer-logo
+{
+    margin-top: 3vh;
+    display: flex;
+    justify-content: center;
+    gap:6vh;
+}
+
+/*For medium device media-query*/
+
+@media screen and (max-width:1200px)
+{
+     nav
+     {
+         flex-direction: column;
+         gap:4vh;
+     }
+     .main-1
+     {
+        flex-direction: column;
+        gap:4vh;
+        align-items: center;
+        width: 100%; /* Ensure it takes full width */
+        text-align: center; /* Centers the text content */
+        margin-bottom: 10vh;
+     }
+     .writing-side
+     {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+     }
+     .main-2
+     {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+     }
+     .container-1,.container-2
+     {
+        width:1000px;
+        display: flex;
+        flex-direction: column; 
+        align-items: center; 
+        text-align: center;
+        height:fit-content;
+     }
+     .bootstrap-img
+     {
+        max-width:500px;
+        max-height:500px;
+     }
+     .right-side,.right-hand
+     {
+        width:70%;
+     }
+}
+@media screen and (max-width: 1800px)
+{
+    .main-3
+    {
+        display: flex;
+        flex-direction: column;
+    }
+    .right-hand
+    {
+        margin-right:30%;
+    }
+}
+
+/*For small device media-query*/
+@media screen and (max-width:768px)
+{
+     nav
+     {
+        flex-direction: column;
+        padding:1vh;
+        gap:2vh;
+        margin-bottom: 4vh;
+     }
+     .navbar-section
+     {
+         display: flex;
+         flex-direction: column;
+         padding:0.5px;
+         width:100%;
+         gap:1vh;
+     }
+     .navbar-section a 
+    {
+        width:100%;
+        background-color: #0d6269;
+        margin:1px 0;
+        text-align: center;
+        align-items: center;
+        border-radius: 2vh;
+        color:white;
+    }
+    .my-name
+    {
+        font-size:50px;
+    }
+    .font-logo
+    {
+        gap:2.5vh;
+    }
+    .image
+    {
+        width:300px;
+        height:400px;
+    }
+    .portfolio
+    {
+        font-size: 40px;
+    }
+    
+     .container-1,.container-2
+     {
+        width:600px;
+     }
+     .bootstrap-img
+     {
+        max-width:400px;
+        max-height:400px;
+     }
+     .color
+     {
+        font-size: 22px;
+     }
+     .left-hand
+     {
+        margin-right:30%;
+     }
+     .msg-container
+    {
+      width:500px;
+      height:450px;
+    }
+   .input
+    {
+      padding:1.8vh 3.5vh;
+    }
+   .comments
+   {
+      padding:2.5vh 3.7vh;
+   }
+   .fa-brands
+   {
+     font-size: 40px;
+   }
+}
